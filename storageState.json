@@ -1,0 +1,26 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://74.225.23.147",
+      "localStorage": [
+        {
+          "name": "accessToken",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI4Y2JlOWY2ZC1kNDJhLTQwNWEtYTBjYi0xMTI2ZDEyZmY1ZjMiLCJzdWIiOiJhZG1pbiIsInJvbGUiOiJBZG1pbmlzdHJhdG9yIiwiaWF0IjoxNzc3Mjk2MTQ1LCJleHAiOjE3NzczMjQ5NDUsInR5cGUiOiJhY2Nlc3MifQ.gD-vlYwOnWbAmD77FXHSCl4BQPzAAHXhnu2jzEvJ85o"
+        },
+        {
+          "name": "refreshToken",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiI5MjI0MjQyNi00ZjdkLTQ0OGMtYmI5OC0yNzgzNjNjZGE5NjMiLCJzdWIiOiJhZG1pbiIsInJvbGUiOiJBZG1pbmlzdHJhdG9yIiwiaWF0IjoxNzc3Mjk2MTQ1LCJleHAiOjE3Nzc5MDA5NDUsInR5cGUiOiJyZWZyZXNoIn0.TnAkeNwm3Frp4wRLyiucdad0nPzilgWJ9uFeEOdnkyQ"
+        },
+        {
+          "name": "permissions",
+          "value": "[{\"id\":1,\"code\":\"TAG_READ\",\"name\":\"Read Tag\"},{\"id\":2,\"code\":\"TAG_UPDATE\",\"name\":\"Modify Tag\"},{\"id\":3,\"code\":\"ASSIGN_TAGS\",\"name\":\"Assign Tags\"},{\"id\":4,\"code\":\"DATA_DOWNLOAD\",\"name\":\"Download Data\"},{\"id\":5,\"code\":\"USER_MANAGE\",\"name\":\"Manage Users\"},{\"id\":6,\"code\":\"VIEW_DASHBOARD\",\"name\":\"View Dashboard\"},{\"id\":7,\"code\":\"AUDIT_VIEW\",\"name\":\"View Audit Logs\"},{\"id\":8,\"code\":\"AUDIT_RESET\",\"name\":\"Delete Audit Logs\"},{\"id\":9,\"code\":\"BRANCH_READ\",\"name\":\"Read Branches\"},{\"id\":10,\"code\":\"BRANCH_CREATE\",\"name\":\"Create Branches\"},{\"id\":11,\"code\":\"BRANCH_UPDATE\",\"name\":\"Modify Branches\"},{\"id\":12,\"code\":\"BRANCH_DELETE\",\"name\":\"Delete Branches\"},{\"id\":13,\"code\":\"DEVICE_READ\",\"name\":\"Read Device\"},{\"id\":14,\"code\":\"DEVICE_CREATE\",\"name\":\"Create Device\"},{\"id\":15,\"code\":\"DEVICE_UPDATE\",\"name\":\"Modify Device\"},{\"id\":16,\"code\":\"DEVICE_DELETE\",\"name\":\"Delete Device\"},{\"id\":17,\"code\":\"ROLE_LIST\",\"name\":\"List Roles\"},{\"id\":18,\"code\":\"ROLE_UPDATE\",\"name\":\"Modify Role\"},{\"id\":19,\"code\":\"ROLE_DELETE\",\"name\":\"Delete Role\"},{\"id\":20,\"code\":\"ROLE_PERMISSION_UPDATE\",\"name\":\"Modify Role Permissions\"},{\"id\":21,\"code\":\"SYSTEM_CONFIG_MANAGE\",\"name\":\"System Configuration\"},{\"id\":\"22\",\"code\":\"LOCATION_READ\",\"name\":\"View Location\"},{\"id\":\"23\",\"code\":\"LOCATION_CREATE\",\"name\":\"Create Location\"},{\"id\":\"24\",\"code\":\"LOCATION_MODIFY\",\"name\":\"Modify Location\"},{\"id\":\"25\",\"code\":\"LOCATION_DELETE\",\"name\":\"Delete Location\"}]"
+        },
+        {
+          "name": "user",
+          "value": "{\"id\":\"691c38d7c80e7f1a35413663\",\"email\":\"admin@example.com\",\"firstName\":\"Admin\",\"lastName\":\"User\",\"roleId\":1,\"roleName\":\"Administrator\",\"statusId\":1,\"statusName\":\"Active\",\"createdAt\":\"2026-04-27T13:22:25.490609\",\"lastLogin\":\"2026-04-27T13:22:25.487930\"}"
+        }
+      ]
+    }
+  ]
+}
